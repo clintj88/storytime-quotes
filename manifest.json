@@ -1,8 +1,8 @@
 {
-  "version": "r7-vol1",
-  "released": "2026-11-01",
-  "sha256": "f0ad8e38f113e8c196282e7b728b492058e63af63f78e4b9a212568dd25b3296",
-  "size": 744951,
-  "url": "https://quotes.storytimeclock.com/quotes-vol1-20260802-wx.txt",
-  "notes": "Rotating corpus, Volume 1 of 6 (release 7). Clean-room public-domain, all 1440 minutes covered."
+  "version": "r8-vol2",
+  "released": "2026-12-02",
+  "sha256": "835057d74b2cea299a7e09dd2c7fd0b2e44a5269c600797f4a23e8f0215d2108",
+  "size": 820254,
+  "url": "https://quotes.storytimeclock.com/quotes-vol2-20260802-wx.txt",
+  "notes": "Rotating corpus, Volume 2 of 6 (release 8). Clean-room public-domain, all 1440 minutes covered."
 }
